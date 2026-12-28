@@ -1,0 +1,1 @@
+{ "desc": "券集市 sitemap", "rules": [{ "action": "allow", "page": "*" }] }

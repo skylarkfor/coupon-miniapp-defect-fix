@@ -1,0 +1,15 @@
+<view wx:if="{{loading}}" class="hint">加载中…</view>
+<view wx:elif="{{error}}" class="hint hint-error">{{error}}</view>
+<view wx:elif="{{orders.length === 0}}" class="hint">还没有订单，去首页逛逛吧</view>
+<view wx:for="{{orders}}" wx:key="orderId" class="card">
+  <view class="row">
+    <text class="title">{{item.title}}</text>
+    <text class="status">{{item.statusText}}</text>
+  </view>
+  <view class="muted">订单号 {{item.orderId}}</view>
+  <view class="row muted">
+    <text>{{item.timeText}} · x{{item.qty}}</text>
+    <text class="price">{{item.amountText}}</text>
+  </view>
+  <button size="mini" class="redeem-btn" bindtap="onTapRedeem">去核销</button>
+</view>

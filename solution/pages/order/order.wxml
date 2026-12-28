@@ -1,0 +1,24 @@
+<view wx:if="{{loadError}}" class="card hint-error">{{loadError}}</view>
+<block wx:elif="{{product}}">
+  <view class="card">
+    <view class="title">{{product.title}}</view>
+    <view class="muted">{{product.shop}} · 面值 ¥{{product.faceValueCents / 100}} · {{product.validDays}} 天内有效</view>
+    <view class="muted">库存 {{product.stock}} 件</view>
+  </view>
+  <view class="card row">
+    <text>购买数量</text>
+    <view class="stepper">
+      <button size="mini" bindtap="onQtyMinus">-</button>
+      <text class="qty">{{qty}}</text>
+      <button size="mini" bindtap="onQtyPlus">+</button>
+    </view>
+  </view>
+  <view class="card row">
+    <text>应付金额</text>
+    <text class="price total">{{totalText}}</text>
+  </view>
+  <view class="footer">
+    <button class="btn-primary" loading="{{submitting}}" bindtap="onSubmit">提交订单</button>
+  </view>
+</block>
+<view wx:else class="card muted">加载中…</view>

@@ -1,0 +1,24 @@
+<view class="search-bar">
+  <input class="search-input" placeholder="搜优惠券、店铺或分类" value="{{keyword}}"
+         bindinput="onSearchInput" bindconfirm="onSearch" confirm-type="search" />
+  <button class="search-btn" size="mini" bindtap="onSearch">搜索</button>
+</view>
+<view class="cat-row">
+  <text wx:for="{{categories}}" wx:key="*this"
+        class="cat {{activeCategory === item ? 'cat-active' : ''}}"
+        data-cat="{{item}}" bindtap="onTapCategory">{{item}}</text>
+</view>
+<view wx:if="{{loading}}" class="hint">加载中…</view>
+<view wx:elif="{{error}}" class="hint hint-error">{{error}}，下拉可重试</view>
+<view wx:elif="{{items.length === 0}}" class="hint">没有找到相关优惠券</view>
+<view wx:for="{{items}}" wx:key="skuId" class="card item" data-sku="{{item.skuId}}" bindtap="onTapItem">
+  <view class="item-main">
+    <view class="item-title">{{item.title}}</view>
+    <view class="muted">{{item.shop}} · {{item.category}} · {{item.validDays}} 天内有效</view>
+    <view class="muted">库存 {{item.stock}} 件</view>
+  </view>
+  <view class="item-side">
+    <view class="price">{{item.priceText}}</view>
+    <view class="buy">去购买</view>
+  </view>
+</view>

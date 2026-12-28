@@ -1,0 +1,7 @@
+.title { font-weight: 600; font-size: 34rpx; margin-bottom: 10rpx; }
+.row { display: flex; justify-content: space-between; align-items: center; }
+.stepper { display: flex; align-items: center; gap: 20rpx; }
+.qty { min-width: 48rpx; text-align: center; }
+.total { font-size: 36rpx; }
+.footer { padding: 30rpx; }
+.hint-error { color: #d33; text-align: center; }

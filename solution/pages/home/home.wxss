@@ -1,0 +1,12 @@
+.search-bar { display: flex; align-items: center; padding: 20rpx; background: #fff; }
+.search-input { flex: 1; background: #f2f2f2; border-radius: 999rpx; padding: 14rpx 28rpx; }
+.search-btn { margin-left: 16rpx; background: #ff6a3d; color: #fff; border-radius: 999rpx; }
+.cat-row { display: flex; gap: 16rpx; padding: 20rpx; }
+.cat { padding: 8rpx 24rpx; background: #fff; border-radius: 999rpx; color: #666; }
+.cat-active { background: #ff6a3d; color: #fff; }
+.hint { text-align: center; color: #999; padding: 60rpx 0; }
+.hint-error { color: #d33; }
+.item { display: flex; justify-content: space-between; align-items: center; }
+.item-title { font-weight: 600; margin-bottom: 8rpx; }
+.item-side { text-align: right; }
+.buy { margin-top: 12rpx; color: #ff6a3d; border: 1rpx solid #ff6a3d; border-radius: 999rpx; padding: 6rpx 20rpx; font-size: 24rpx; }

@@ -1,0 +1,5 @@
+.code-card { text-align: center; padding: 50rpx 24rpx; }
+.code { font-size: 64rpx; font-weight: 700; letter-spacing: 6rpx; margin: 30rpx 0 16rpx; }
+.code-empty { color: #ccc; }
+.hint { margin-top: 16rpx; color: #666; }
+.refresh-btn { margin-top: 30rpx; color: #ff6a3d; border: 1rpx solid #ff6a3d; border-radius: 999rpx; background: #fff; }

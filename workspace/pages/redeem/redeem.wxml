@@ -1,0 +1,9 @@
+<view class="card code-card">
+  <view class="muted">到店核销码</view>
+  <view wx:if="{{code}}" class="code">{{code}}</view>
+  <view wx:else class="code code-empty">---- ----</view>
+  <view class="muted">{{countdownText}}</view>
+  <view class="hint">{{hint}}</view>
+  <button size="mini" class="refresh-btn" bindtap="onTapRefresh">立即刷新</button>
+</view>
+<view class="card muted">核销码每分钟自动轮换，截图无效，请现场出示。</view>
